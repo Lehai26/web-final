@@ -5,6 +5,10 @@ const CONFIG = {
   SITE_NAME: "하이 영화 플러스원",   // 공용 헤더의 서비스 이름
   MY_ID: "lehai26",                    // 내 GitHub 아이디(소문자). 내 플러스원 메뉴가 pages/MY_ID/ 로 감
   PAGES: [                      // PR로 받아 Merge한 동료 페이지(받은 뒤 내가 한 줄씩 더함)
-    // { id: "kim123", name: "원작 소설 찾기" },
+     { id: "quangkhai030215", name: "영화" },
+    { id: "faraaaway", name: "영화 ost 찾기" } ,
+    { id: "bowmouse", name: "무비 앤 북" },
+    { id: "hywoo325", name: "대전 탐방" },
+  { id: "trongkhoi3007-hue", name: "시네픽 (CINE PICK)" }
   ]
 };
