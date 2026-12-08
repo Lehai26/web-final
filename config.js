@@ -9,6 +9,7 @@ const CONFIG = {
     { id: "faraaaway", name: "영화 ost 찾기" } ,
     { id: "bowmouse", name: "무비 앤 북" },
     { id: "hywoo325", name: "대전 탐방" },
-  { id: "trongkhoi3007-hue", name: "시네픽 (CINE PICK)" }
+  { id: "trongkhoi3007-hue", name: "시네픽 (CINE PICK)" },
+  { id: "ta2901", name: "Mood Movie Finder" },
   ]
 };
