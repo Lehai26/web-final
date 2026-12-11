@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>도서 목록 | 책장 플러스원</title>
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="book.css">
+  <link rel="stylesheet" href="board.css">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main>
+    <h1>오늘의 책장</h1>
+    <p>새로운 책을 발견하고 마음에 드는 책을 찜해 보세요.</p>
+    <form class="toolbar" id="search-form">
+      <input id="q" type="search" placeholder="책 제목이나 저자 검색" aria-label="책 제목이나 저자 검색">
+      <button type="submit">검색</button>
+      <label for="sort">정렬</label>
+      <select id="sort">
+        <option value="reviews">평가 참여 많은 순</option>
+        <option value="rating">평점 높은 순</option>
+        <option value="newest">최신 출간 순</option>
+        <option value="title">제목 가나다순</option>
+      </select>
+    </form>
+    <p class="count-line"><span id="count">도서 정보를 불러오는 중</span> · 찜 <span id="likeCount">0</span>권</p>
+    <button id="clear-liked" type="button">찜 목록 모두 지우기</button>
+    <section id="board" class="board" aria-label="도서 목록"></section>
+  </main>
+  <footer id="site-footer">
+    <p>도서 정보: Google Books</p>
+    <p>평가 수는 Google Books에 표시된 이용자 평가 참여 수입니다.</p>
+  </footer>
+  <script src="config.js"></script>
+  <script src="keys.js"></script>
+  <script src="common.js"></script>
+  <script src="book-api.js"></script>
+  <script src="board.js"></script>
+</body>
+</html>
