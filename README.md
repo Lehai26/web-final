@@ -11,8 +11,8 @@
 | 페이지 | 파일 | 보여 주는 것 |
 |---|---|---|
 | 보드 | index.html, board.js, board.css | TMDB 상영 중 영화 20편(포스터, 평점), 검색, 정렬, 찜|
-| 박스오피스 | boxoffice.html, boxoffice.js, boxoffice.css | |
-| 상세 | detail.html, detail.js, detail.css | |
+| 박스오피스 | boxoffice.html, boxoffice.js, boxoffice.css |어제 박스오피스 순위 10위와 포스터 |
+| 상세 | detail.html, detail.js, detail.css | 영화 한 편의 개봉일, 평점, 장르, 상영시간, 줄거리|
 | 플러스원 | pages/lehai26/ | |
 
 ## 사용 API
