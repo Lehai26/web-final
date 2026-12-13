@@ -1,6 +1,6 @@
 # 레탄하이
 
-- 한 줄 소개 :
+- 한 줄 소개 :상영 중 영화와 박스오피스를 한곳에서 보기 위한 사람
 - 만든 사람 : 레탄하이(Lehai26)
 - 사이트 주소 : https://lehai26.github.io/web-final/
 - 저장소 주소 :https://github.com/Lehai26/web-final
@@ -39,7 +39,8 @@
 
 | 받아 간 사람 아이디 | PR 링크 |
 |---|---|
-| | |
+| hywoo325|https://github.com/Lehai26/web-final/pull/6 |
+|Ta2901|https://github.com/Lehai26/web-final/pull/10|
 
 받은 PR(인바운드: 내 사이트 메뉴에 단 동료 페이지)
 
