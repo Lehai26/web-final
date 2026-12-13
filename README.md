@@ -39,18 +39,27 @@
 
 | 받아 간 사람 아이디 | PR 링크 |
 |---|---|
-| hywoo325|https://github.com/Lehai26/web-final/pull/6 |
-|Ta2901|https://github.com/Lehai26/web-final/pull/10|
-
+| hywoo325|hywoo325/web-final#5|
+|Ta2901|Ta2901/web-final#2|
+|quangkhai030215 |quangkhai030215/web-final#8|
+|bowmouse|bowmouse/web-final#8|
+|faraaaway|faraaaway/web-final#3|
 받은 PR(인바운드: 내 사이트 메뉴에 단 동료 페이지)
 
 | 보낸 사람 아이디 | 페이지 이름 | PR 링크 |
 |---|---|---|
-| | | |
+|hywoo325 |대전 탐방 | https://github.com/Lehai26/web-final/pull/6|
+|Ta2901 | What's Your Mood Today?|https://github.com/Lehai26/web-final/pull/10 |
+|quangkhai030215 |대전 오늘의 날씨 | https://github.com/Lehai26/web-final/pull/11|
+|bowmouse | 영화에서 책으로|https://github.com/Lehai26/web-final/pull/4 |
+|faraaaway |영화 OST 찾기 |https://github.com/Lehai26/web-final/pull/1 |
+
 
 ## 첫 사용자 의견과 고친 것
-- 받은 의견 3줄 :
-- 고친 것 1개 :
+- 받은 의견 3줄 :없음
+- 고친 것 1개 :없음
 
 ## 생성형 AI 사용 내역 (없으면 "없음")
 - 날짜, 질문 요지, 답변 요약, 채택 여부, 관련 파일 :
+- ldongCode2로 지역 코드 목록 확인 제안. AI가 처음 제시한 코드(29, 36)는 틀렸음 | 채택 (API 실제 응답으로 광주·전남 12, 세종 36110 확인)
+- 지역 필터에서 대전을 선택하면 결과가 없는 원인 | areaCode 대신 lDongRegnCd 사용 제안, 콘솔 테스트 코드 제공 | 채택 (직접 테스트로 확인 후 적용)
