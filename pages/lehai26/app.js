@@ -33,8 +33,8 @@ function mapItem(item) {
     address,
     region: address.split(" ")[0] || "기타",
     tel: item.tel || "",
-    image: item.firstimage || item.firstimage2 || "",
-    // image: (item.firstimage || item.firstimage2 || "").replace(/^http:\/\//, "https://"),
+    //image: item.firstimage || item.firstimage2 || "",
+     image: (item.firstimage || item.firstimage2 || "").replace(/^http:\/\//, "https://"),
   };
 }
 
@@ -85,16 +85,13 @@ async function loadPlusOne(keyword = "") {
   result.innerHTML = "";
 
   try {
-    // 지역은 API에 areaCode로 보냄 → 40개 안에 없던 지역(예: 대전)도 검색됨
-    // const params = { numOfRows: 40, pageNo: 1, arrange: "Q" }; // Q: 이미지 있는 것 우선
-    // const areaCode = $("regionFilter").value;
-    // if (areaCode) params.areaCode = areaCode;
+   
      const params = { numOfRows: 40, pageNo: 1, arrange: "Q" }; // Q: 이미지 있는 것 우선
   
     const region = $("regionFilter").value;
     if (region) params.lDongRegnCd = region;
 
-    
+
 
     const items = keyword
       ? await fetchItems("searchKeyword2", { ...params, keyword })
