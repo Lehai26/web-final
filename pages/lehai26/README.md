@@ -13,7 +13,7 @@ https://apis.data.go.kr/B551011/KorService2/areaBasedList2?serviceKey=8708cfde04
 
 ## 가져가는 법(받는 사람이 할 일)
 1. 이 PR의 Files changed를 확인하고 리뷰 코멘트를 남긴 뒤 Merge합니다.
-2. 내 config.js의 PAGES에 한 줄을 더합니다:<br>{ id: "lehai26", name: "페이지 이름" },
+2. 내 config.js의 PAGES에 한 줄을 더합니다:<br>{ id: "lehai26", name: "하이 영화 플러스원" },
 3. 키는 이 폴더의 keys.js(만든 사람의 키)에 있어 따로 할 일이 없습니다.
 
 ## 출처
