@@ -18,5 +18,5 @@ https://apis.data.go.kr/B551011/KorService2/areaBasedList2?serviceKey=8708cfde04
 
 ## 출처
 - (API 제공기관, 이용 조건, 이미지 출처)
-- 음식점 정보와 사진: 한국관광공사_국문 관광정보 서비스_GW (TourAPI), 공공데이터포털(data.go.kr
+- 음식점 정보와 사진: 한국관광공사_국문 관광정보 서비스_GW (TourAPI), 공공데이터포털(data.go.kr)
 - 별점·리뷰: API에서 제공하지 않아 직접 구현, 브라우저 localStorage에 저장
