@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>출처와 이용 안내 | 책장 플러스원</title>
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="book.css">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main>
+    <h1>출처와 이용 안내</h1>
+    <section><h2>출처와 라이선스</h2>
+      <p>도서 제목, 저자, 출판사, 출간일, 소개, 평점 및 표지 정보는 Google Books API에서 가져옵니다.</p>
+      <p><a href="https://books.google.com/" target="_blank" rel="noopener noreferrer">Google Books</a> · <a href="https://developers.google.com/books" target="_blank" rel="noopener noreferrer">Google Books API 문서</a></p>
+      <p>도서 표지는 yes24가 제공하는 이미지 주소로 표시합니다.</p>
+    </section>
+    <section><h2>키 관리 방법</h2>
+      <p>개인 비밀번호나 GitHub 토큰은 코드에 작성하지 않습니다.</p>
+    </section>
+    <section><h2>입력값의 행방</h2>
+      <p>검색어는 도서 검색 요청에만 사용되며, 이 사이트 자체 서버에 저장하지 않습니다. 검색 요청은 Google Books API로 전송됩니다.</p>
+    </section>
+    <section><h2>저장값 지우는 법</h2>
+      <p>찜 목록은 현재 브라우저의 localStorage에 저장됩니다. 도서 목록의 ‘찜 목록 모두 지우기’ 버튼을 누르면 찜 목록을 비울 수 있습니다.</p>
+    </section>
+  </main>
+  <footer id="site-footer"><p>자료 출처: Google Books API</p></footer>
+  <script src="config.js"></script>
+  <script src="keys.js"></script>
+  <script src="common.js"></script>
+  <script src="book-api.js"></script>
+</body>
+</html>

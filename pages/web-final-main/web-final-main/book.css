@@ -1,0 +1,15 @@
+/* common.css는 스타터 공용 파일이므로 수정하지 않고, 도서 사이트 모양만 덧씌웁니다. */
+:root { --book-ink:#292c27; --book-paper:#f6f3ec; --book-green:#425c4b; --book-gold:#c49a58; --book-line:#ded8cb; }
+body { background:var(--book-paper); color:var(--book-ink); }
+.site-name::before { content:"📚"; }
+#site-header { gap:18px; }
+#site-header nav a[aria-current="page"] { color:var(--book-gold); font-weight:800; }
+main { width:min(1100px,calc(100% - 32px)); margin:0 auto; padding:28px 0 56px; }
+main > h1 { margin:12px 0 8px; font-size:clamp(1.8rem,4vw,2.6rem); }
+#site-footer { border-top:1px solid var(--book-line); background:#eee9df; color:#665f54; }
+#site-footer p[lang="en"] { display:none; }
+.sample-banner { background:#f0e5cf; color:#5b4931; }
+.state-msg { padding:14px 16px; border-radius:12px; }
+.peer-pages { display:grid; grid-template-columns:1fr; gap:16px; }
+@media (min-width:600px) { .peer-pages { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media (min-width:1024px) { .peer-pages { grid-template-columns:repeat(3,minmax(0,1fr)); } }

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>인기 도서 | 책장 플러스원</title>
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="book.css">
+  <link rel="stylesheet" href="board.css">
+  <link rel="stylesheet" href="boxoffice.css">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main>
+    <h1>인기 도서 TOP 10</h1>
+    <p class="popular-intro" id="basis">Google Books 검색 결과를 바탕으로 도서를 정리합니다.</p>
+    <section id="boxoffice" aria-label="인기 도서 목록"></section>
+  </main>
+  <footer id="site-footer">
+    <p>자료 출처: Google Books API</p>
+    <p>순위 기준: 검색 결과 중 평가 참여 수 내림차순이며, 서점의 실제 판매량 순위와는 다릅니다.</p>
+  </footer>
+  <script src="config.js"></script>
+  <script src="keys.js"></script>
+  <script src="common.js"></script>
+  <script src="book-api.js"></script>
+  <script src="boxoffice.js"></script>
+</body>
+</html>
